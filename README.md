@@ -184,6 +184,7 @@ These tools accelerated development while maintaining code quality and best prac
 This implementation builds upon my extensive research in path tracking algorithms. I have previously published a comprehensive comparison of path tracking controllers:
 
 **["Comparative Analysis of Path Tracking Controllers for Autonomous Vehicles"](https://ieeexplore.ieee.org/abstract/document/11134907/)**
+
 **["Code for Comparative Analysis of Path Tracking Controllers for Autonomous Vehicles"](https://github.com/Shasankgunturu/path_tracking_algorithms)**
 
 The paper compares Pure Pursuit, Stanley, and LQR controllers for Ackermann-steered vehicles in ROS1, providing valuable insights that informed the current ROS2 implementation for differential drive robots.
